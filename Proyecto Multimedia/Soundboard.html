@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel de Sonidos</title>
+
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #1e1e2f;
+    text-align: center;
+    color: white;
+}
+
+h1{
+    margin-top: 20px;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(4, 120px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+button{
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    padding: 0;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+button img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Panel de Sonidos</h1>
+
+<div class="contenedor">
+
+<button onclick="sonar('audio1')"><img src="imagenes/img1.png"></button>
+<button onclick="sonar('audio2')"><img src="imagenes/img2.png"></button>
+<button onclick="sonar('audio3')"><img src="imagenes/img3.png"></button>
+
+<button onclick="sonar('audio4')"><img src="imagenes/img4.png"></button>
+<button onclick="sonar('audio5')"><img src="imagenes/img5.png"></button>
+<button onclick="sonar('audio6')"><img src="imagenes/img6.png"></button>
+
+<button onclick="sonar('audio7')"><img src="imagenes/img7.png"></button>
+<button onclick="sonar('audio8')"><img src="imagenes/img8.png"></button>
+<button onclick="sonar('audio9')"><img src="imagenes/img9.png"></button>
+
+<button onclick="sonar('audio10')"><img src="imagenes/img10.png"></button>
+<button onclick="sonar('audio11')"><img src="imagenes/img11.png"></button>
+<button onclick="sonar('audio12')"><img src="imagenes/img12.png"></button>
+
+</div>
+
+<!-- Audios -->
+
+<audio id="audio1" src="audio/img1.mp3"></audio>
+<audio id="audio2" src="audio/img2.mp3"></audio>
+<audio id="audio3" src="audio/img3.mp3"></audio>
+<audio id="audio4" src="audio/img4.mp3"></audio>
+<audio id="audio5" src="audio/img5.mp3"></audio>
+<audio id="audio6" src="audio/img6.mp3"></audio>
+<audio id="audio7" src="audio/img7.mp3"></audio>
+<audio id="audio8" src="audio/img8.mp3"></audio>
+<audio id="audio9" src="audio/img9.mp3"></audio>
+<audio id="audio10" src="audio/img10.mp3"></audio>
+<audio id="audio11" src="audio/img11.mp3"></audio>
+<audio id="audio12" src="audio/img12.mp3"></audio>
+
+<script>
+
+function sonar(id){
+    var audio = document.getElementById(id);
+    audio.currentTime = 0;
+    audio.play();
+}
+
+</script>
+
+</body>
+</html>
